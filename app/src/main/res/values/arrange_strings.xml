@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab: native arrange page, replacing the old local web page -->
+    <string name="arrange_open">Arrange</string>
+    <string name="arrange_open_body">Sort apps and folders, change names and icons, add photos and videos and set the weather city, all here on this tablet.</string>
+    <string name="arrange_page_title">Arrange</string>
+    <string name="arrange_page_body">Pick an app or a folder on the left, then edit it on the right. Nothing is saved until it says Saved.</string>
+    <string name="arrange_close">Close</string>
+    <string name="arrange_tab_apps">Apps</string>
+    <string name="arrange_tab_media">Photos &amp; videos</string>
+    <string name="arrange_tab_weather">Weather</string>
+    <string name="arrange_tab_about">About</string>
+    <string name="arrange_hint">Drag a tile to move it, or use the buttons below</string>
+    <string name="arrange_cancel">Cancel</string>
+    <string name="arrange_done">Done</string>
+
+    <string name="arrange_pick_hint">Pick an app, or a folder to rename it</string>
+    <string name="arrange_hidden">Hidden</string>
+    <string name="arrange_rename">Name shown under the tile</string>
+    <string name="arrange_save_name">Save name</string>
+    <string name="arrange_saved">Saved</string>
+    <string name="arrange_icon_section">Tile picture</string>
+    <string name="arrange_icon_upload">Choose a picture from this tablet</string>
+    <string name="arrange_icon_library">Ready-made pictures</string>
+    <string name="arrange_icon_none">No ready-made pictures for this app yet</string>
+    <string name="arrange_icon_borrow">Borrow another app\'s picture</string>
+    <string name="arrange_icon_reset">Go back to the app\'s own picture</string>
+    <string name="arrange_icon_saved">Picture saved</string>
+    <string name="arrange_icon_failed">That file could not be used</string>
+    <string name="arrange_place_section">Place on the home screen</string>
+    <string name="arrange_hide">Hide this app</string>
+    <string name="arrange_unhide">Show this app again</string>
+    <string name="arrange_to_folder">Move into %1$s</string>
+    <string name="arrange_new_folder">Put into a new folder</string>
+    <string name="arrange_out_of_folder">Take out of its folder</string>
+    <string name="arrange_move_left">Move one place left</string>
+    <string name="arrange_move_right">Move one place right</string>
+    <string name="arrange_ungroup">Take this folder apart</string>
+
+    <string name="arrange_photos_section">My photos</string>
+    <string name="arrange_add_photos">Add photos</string>
+    <string name="arrange_photos_added">%1$d photos added</string>
+    <string name="arrange_delete_photo">Remove %1$s</string>
+    <string name="arrange_videos_section">My videos for the screensaver</string>
+    <string name="arrange_add_video">Add a video</string>
+    <string name="arrange_video_saved">Video saved</string>
+    <string name="arrange_video_failed">That video could not be added</string>
+    <string name="arrange_delete_video">Remove %1$s</string>
+    <string name="arrange_media_hint">Photos and videos come from this tablet\'s own files. MP4 and MOV videos only.</string>
+
+    <string name="arrange_weather_section">Weather city</string>
+    <string name="arrange_weather_city_now">Weather is shown for: %1$s</string>
+    <string name="arrange_weather_use">Use this city</string>
+    <string name="arrange_weather_auto">Guess the city automatically</string>
+    <string name="arrange_weather_hint">Type a city name and tap Use this city. Automatic guessing reads the network\'s public address and can be wrong.</string>
+    <string name="arrange_city_not_found">That city was not found</string>
+    <string name="arrange_copy_report">Copy diagnostics</string>
+    <string name="arrange_delete_confirm">Tap again to remove %1$s</string>
+    <string name="arrange_city_empty">Type a city name first</string>
+</resources>

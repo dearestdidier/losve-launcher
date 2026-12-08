@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab: встроенная страница настройки вместо локальной веб-страницы -->
+    <string name="arrange_open">Настройка</string>
+    <string name="arrange_open_body">Порядок приложений и папок, имена и значки, фото и видео, город погоды — всё прямо на этом планшете.</string>
+    <string name="arrange_page_title">Настройка</string>
+    <string name="arrange_page_body">Выберите приложение или папку слева, затем измените справа. Изменения сохраняются только после сообщения «Сохранено».</string>
+    <string name="arrange_close">Закрыть</string>
+    <string name="arrange_tab_apps">Приложения</string>
+    <string name="arrange_tab_media">Фото и видео</string>
+    <string name="arrange_tab_weather">Погода</string>
+    <string name="arrange_tab_about">О приложении</string>
+    <string name="arrange_hint">Перетащите плитку, чтобы переместить её, или используйте кнопки ниже</string>
+    <string name="arrange_cancel">Отмена</string>
+    <string name="arrange_done">Готово</string>
+
+    <string name="arrange_pick_hint">Выберите приложение или папку для переименования</string>
+    <string name="arrange_hidden">Скрыто</string>
+    <string name="arrange_rename">Имя под плиткой</string>
+    <string name="arrange_save_name">Сохранить имя</string>
+    <string name="arrange_saved">Сохранено</string>
+    <string name="arrange_icon_section">Картинка плитки</string>
+    <string name="arrange_icon_upload">Выбрать картинку на планшете</string>
+    <string name="arrange_icon_library">Готовые картинки</string>
+    <string name="arrange_icon_none">Для этого приложения пока нет готовых картинок</string>
+    <string name="arrange_icon_borrow">Взять картинку другого приложения</string>
+    <string name="arrange_icon_reset">Вернуть картинку приложения</string>
+    <string name="arrange_icon_saved">Картинка сохранена</string>
+    <string name="arrange_icon_failed">Этот файл не удалось использовать</string>
+    <string name="arrange_place_section">Место на главном экране</string>
+    <string name="arrange_hide">Скрыть приложение</string>
+    <string name="arrange_unhide">Показать приложение снова</string>
+    <string name="arrange_to_folder">Переместить в %1$s</string>
+    <string name="arrange_new_folder">Поместить в новую папку</string>
+    <string name="arrange_out_of_folder">Вынуть из папки</string>
+    <string name="arrange_move_left">Сдвинуть влево</string>
+    <string name="arrange_move_right">Сдвинуть вправо</string>
+    <string name="arrange_ungroup">Разобрать эту папку</string>
+
+    <string name="arrange_photos_section">Мои фото</string>
+    <string name="arrange_add_photos">Добавить фото</string>
+    <string name="arrange_photos_added">Добавлено фото: %1$d</string>
+    <string name="arrange_delete_photo">Удалить %1$s</string>
+    <string name="arrange_videos_section">Мои видео для заставки</string>
+    <string name="arrange_add_video">Добавить видео</string>
+    <string name="arrange_video_saved">Видео сохранено</string>
+    <string name="arrange_video_failed">Это видео не удалось добавить</string>
+    <string name="arrange_delete_video">Удалить %1$s</string>
+    <string name="arrange_media_hint">Фото и видео берутся из файлов на самом планшете. Видео: только MP4 и MOV.</string>
+
+    <string name="arrange_weather_section">Город погоды</string>
+    <string name="arrange_weather_city_now">Погода показывается для: %1$s</string>
+    <string name="arrange_weather_use">Использовать этот город</string>
+    <string name="arrange_weather_auto">Определять город автоматически</string>
+    <string name="arrange_weather_hint">Введите название города и нажмите «Использовать этот город». Автоматическое определение использует сетевой адрес и может ошибаться.</string>
+    <string name="arrange_city_not_found">Такой город не найден</string>
+    <string name="arrange_copy_report">Скопировать диагностику</string>
+    <string name="arrange_delete_confirm">Нажмите ещё раз, чтобы удалить %1$s</string>
+    <string name="arrange_city_empty">Сначала введите название города</string>
+</resources>

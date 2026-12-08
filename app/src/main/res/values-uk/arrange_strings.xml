@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab: вбудована сторінка налаштування замість локальної вебсторінки -->
+    <string name="arrange_open">Налаштування</string>
+    <string name="arrange_open_body">Порядок застосунків і тек, назви та значки, фото й відео, місто погоди — усе просто на цьому планшеті.</string>
+    <string name="arrange_page_title">Налаштування</string>
+    <string name="arrange_page_body">Виберіть застосунок або теку ліворуч, потім змініть праворуч. Зміни зберігаються лише після повідомлення «Збережено».</string>
+    <string name="arrange_close">Закрити</string>
+    <string name="arrange_tab_apps">Застосунки</string>
+    <string name="arrange_tab_media">Фото й відео</string>
+    <string name="arrange_tab_weather">Погода</string>
+    <string name="arrange_tab_about">Про застосунок</string>
+    <string name="arrange_hint">Перетягніть плитку, щоб перемістити її, або скористайтеся кнопками нижче</string>
+    <string name="arrange_cancel">Скасувати</string>
+    <string name="arrange_done">Готово</string>
+
+    <string name="arrange_pick_hint">Виберіть застосунок або теку для перейменування</string>
+    <string name="arrange_hidden">Приховано</string>
+    <string name="arrange_rename">Назва під плиткою</string>
+    <string name="arrange_save_name">Зберегти назву</string>
+    <string name="arrange_saved">Збережено</string>
+    <string name="arrange_icon_section">Картинка плитки</string>
+    <string name="arrange_icon_upload">Вибрати картинку на планшеті</string>
+    <string name="arrange_icon_library">Готові картинки</string>
+    <string name="arrange_icon_none">Для цього застосунку ще немає готових картинок</string>
+    <string name="arrange_icon_borrow">Позичити картинку іншого застосунку</string>
+    <string name="arrange_icon_reset">Повернути власну картинку застосунку</string>
+    <string name="arrange_icon_saved">Картинку збережено</string>
+    <string name="arrange_icon_failed">Цей файл не вдалося використати</string>
+    <string name="arrange_place_section">Місце на головному екрані</string>
+    <string name="arrange_hide">Приховати застосунок</string>
+    <string name="arrange_unhide">Показати застосунок знову</string>
+    <string name="arrange_to_folder">Перемістити до %1$s</string>
+    <string name="arrange_new_folder">Помістити до нової теки</string>
+    <string name="arrange_out_of_folder">Вийняти з теки</string>
+    <string name="arrange_move_left">Зсунути вліво</string>
+    <string name="arrange_move_right">Зсунути вправо</string>
+    <string name="arrange_ungroup">Розібрати цю теку</string>
+
+    <string name="arrange_photos_section">Мої фото</string>
+    <string name="arrange_add_photos">Додати фото</string>
+    <string name="arrange_photos_added">Додано фото: %1$d</string>
+    <string name="arrange_delete_photo">Видалити %1$s</string>
+    <string name="arrange_videos_section">Мої відео для заставки</string>
+    <string name="arrange_add_video">Додати відео</string>
+    <string name="arrange_video_saved">Відео збережено</string>
+    <string name="arrange_video_failed">Це відео не вдалося додати</string>
+    <string name="arrange_delete_video">Видалити %1$s</string>
+    <string name="arrange_media_hint">Фото й відео беруться з файлів на самому планшеті. Відео: лише MP4 і MOV.</string>
+
+    <string name="arrange_weather_section">Місто погоди</string>
+    <string name="arrange_weather_city_now">Погода показується для: %1$s</string>
+    <string name="arrange_weather_use">Використати це місто</string>
+    <string name="arrange_weather_auto">Визначати місто автоматично</string>
+    <string name="arrange_weather_hint">Введіть назву міста й натисніть «Використати це місто». Автоматичне визначення базується на мережевій адресі й може помилятися.</string>
+    <string name="arrange_city_not_found">Таке місто не знайдено</string>
+    <string name="arrange_copy_report">Скопіювати діагностику</string>
+    <string name="arrange_delete_confirm">Натисніть ще раз, щоб видалити %1$s</string>
+    <string name="arrange_city_empty">Спочатку введіть назву міста</string>
+</resources>

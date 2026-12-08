@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab：平板触屏界面 -->
+    <string name="menu_rename_app">改名</string>
+    <string name="menu_save_name">保存名称</string>
+    <string name="tab_performance">性能</string>
+    <string name="tab_video_cap">视频：1080P / 30fps / 关闭 HDR</string>
+    <string name="tab_auto_bitrate">自动降低码率</string>
+    <string name="tab_glass">毛玻璃虚化</string>
+    <string name="tab_glass_high">高（双层虚化）</string>
+    <string name="tab_glass_low">低（单层）</string>
+    <string name="tab_glass_off">关闭（纯色）</string>
+    <string name="tab_low_animation">降低动画</string>
+</resources>

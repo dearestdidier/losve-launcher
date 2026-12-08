@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab: сенсорный интерфейс для планшета -->
+    <string name="menu_rename_app">Переименовать</string>
+    <string name="menu_save_name">Сохранить имя</string>
+    <string name="tab_performance">Производительность</string>
+    <string name="tab_video_cap">Видео: 1080p / 30 кадр/с / SDR</string>
+    <string name="tab_auto_bitrate">Авт. снижение битрейта</string>
+    <string name="tab_glass">Матовое стекло</string>
+    <string name="tab_glass_high">Высокое (два слоя)</string>
+    <string name="tab_glass_low">Низкое (один слой)</string>
+    <string name="tab_glass_off">Выкл. (сплошной цвет)</string>
+    <string name="tab_low_animation">Меньше анимации</string>
+</resources>

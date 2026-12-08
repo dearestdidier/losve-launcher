@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab：原生整理页，替代旧的本机网页 -->
+    <string name="arrange_open">整理</string>
+    <string name="arrange_open_body">在这台平板上就能排列应用和文件夹、改名称和图标、添加照片视频、设置天气城市。</string>
+    <string name="arrange_page_title">整理</string>
+    <string name="arrange_page_body">在左边点选应用或文件夹，在右边修改。看到「已保存」才算生效。</string>
+    <string name="arrange_close">关闭</string>
+    <string name="arrange_tab_apps">应用</string>
+    <string name="arrange_tab_media">照片与视频</string>
+    <string name="arrange_tab_weather">天气</string>
+    <string name="arrange_tab_about">关于</string>
+    <string name="arrange_hint">拖动图标调整位置，或用下面的按钮</string>
+    <string name="arrange_cancel">取消</string>
+    <string name="arrange_done">完成</string>
+
+    <string name="arrange_pick_hint">点选一个应用，或点选文件夹改名</string>
+    <string name="arrange_hidden">已隐藏</string>
+    <string name="arrange_rename">图标下方显示的名称</string>
+    <string name="arrange_save_name">保存名称</string>
+    <string name="arrange_saved">已保存</string>
+    <string name="arrange_icon_section">图标图片</string>
+    <string name="arrange_icon_upload">从平板选择图片</string>
+    <string name="arrange_icon_library">现成的图标图片</string>
+    <string name="arrange_icon_none">这个应用还没有现成图片</string>
+    <string name="arrange_icon_borrow">借用其他应用的图片</string>
+    <string name="arrange_icon_reset">恢复应用自己的图片</string>
+    <string name="arrange_icon_saved">图片已保存</string>
+    <string name="arrange_icon_failed">这个文件无法使用</string>
+    <string name="arrange_place_section">在桌面上的位置</string>
+    <string name="arrange_hide">隐藏这个应用</string>
+    <string name="arrange_unhide">重新显示这个应用</string>
+    <string name="arrange_to_folder">放入 %1$s</string>
+    <string name="arrange_new_folder">放入新建文件夹</string>
+    <string name="arrange_out_of_folder">移出文件夹</string>
+    <string name="arrange_move_left">向左移一格</string>
+    <string name="arrange_move_right">向右移一格</string>
+    <string name="arrange_ungroup">解散这个文件夹</string>
+
+    <string name="arrange_photos_section">我的照片</string>
+    <string name="arrange_add_photos">添加照片</string>
+    <string name="arrange_photos_added">已添加 %1$d 张照片</string>
+    <string name="arrange_delete_photo">删除 %1$s</string>
+    <string name="arrange_videos_section">屏保用的我的视频</string>
+    <string name="arrange_add_video">添加视频</string>
+    <string name="arrange_video_saved">视频已保存</string>
+    <string name="arrange_video_failed">这个视频无法添加</string>
+    <string name="arrange_delete_video">删除 %1$s</string>
+    <string name="arrange_media_hint">照片和视频都从这台平板自己的文件里选。视频只支持 MP4 和 MOV。</string>
+
+    <string name="arrange_weather_section">天气城市</string>
+    <string name="arrange_weather_city_now">当前天气城市：%1$s</string>
+    <string name="arrange_weather_use">使用这个城市</string>
+    <string name="arrange_weather_auto">自动判断城市</string>
+    <string name="arrange_weather_hint">输入城市名称后点「使用这个城市」。自动判断依据网络公网地址，可能不准确。</string>
+    <string name="arrange_city_not_found">没有找到这个城市</string>
+    <string name="arrange_copy_report">复制诊断信息</string>
+    <string name="arrange_delete_confirm">再点一次删除 %1$s</string>
+    <string name="arrange_city_empty">请先输入城市名称</string>
+</resources>

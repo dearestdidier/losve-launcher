@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+*.apk
+
+# Machine- and household-specific: TV addresses, signing key. Hand over privately.
+local/
+.DS_Store

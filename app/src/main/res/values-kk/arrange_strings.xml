@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab: жергілікті веб-беттің орнына ендірілген реттеу беті -->
+    <string name="arrange_open">Реттеу</string>
+    <string name="arrange_open_body">Қолданбалар мен қалталардың реті, атаулар мен белгішелер, фото мен бейне, ауа райы қаласы — бәрі осы планшетте.</string>
+    <string name="arrange_page_title">Реттеу</string>
+    <string name="arrange_page_body">Сол жақтан қолданбаны немесе қалтаны таңдап, оң жақта өзгертіңіз. «Сақталды» деген хабар шыққанша өзгерістер сақталмайды.</string>
+    <string name="arrange_close">Жабу</string>
+    <string name="arrange_tab_apps">Қолданбалар</string>
+    <string name="arrange_tab_media">Фото мен бейне</string>
+    <string name="arrange_tab_weather">Ауа райы</string>
+    <string name="arrange_tab_about">Туралы</string>
+    <string name="arrange_hint">Плитканы сүйреп орнын ауыстырыңыз немесе төменгі батырмаларды пайдаланыңыз</string>
+    <string name="arrange_cancel">Болдырмау</string>
+    <string name="arrange_done">Дайын</string>
+
+    <string name="arrange_pick_hint">Қолданбаны немесе атауын өзгерту үшін қалтаны таңдаңыз</string>
+    <string name="arrange_hidden">Жасырылған</string>
+    <string name="arrange_rename">Плитка астындағы атау</string>
+    <string name="arrange_save_name">Атауды сақтау</string>
+    <string name="arrange_saved">Сақталды</string>
+    <string name="arrange_icon_section">Плитка суреті</string>
+    <string name="arrange_icon_upload">Планшеттен сурет таңдау</string>
+    <string name="arrange_icon_library">Дайын суреттер</string>
+    <string name="arrange_icon_none">Бұл қолданбаға әзірше дайын сурет жоқ</string>
+    <string name="arrange_icon_borrow">Басқа қолданбаның суретін алу</string>
+    <string name="arrange_icon_reset">Қолданбаның өз суретіне қайту</string>
+    <string name="arrange_icon_saved">Сурет сақталды</string>
+    <string name="arrange_icon_failed">Бұл файлды пайдалану мүмкін болмады</string>
+    <string name="arrange_place_section">Негізгі экрандағы орны</string>
+    <string name="arrange_hide">Қолданбаны жасыру</string>
+    <string name="arrange_unhide">Қолданбаны қайта көрсету</string>
+    <string name="arrange_to_folder">%1$s ішіне жылжыту</string>
+    <string name="arrange_new_folder">Жаңа қалтаға салу</string>
+    <string name="arrange_out_of_folder">Қалтадан шығару</string>
+    <string name="arrange_move_left">Солға бір орын жылжыту</string>
+    <string name="arrange_move_right">Оңға бір орын жылжыту</string>
+    <string name="arrange_ungroup">Бұл қалтаны тарату</string>
+
+    <string name="arrange_photos_section">Менің фотоларым</string>
+    <string name="arrange_add_photos">Фото қосу</string>
+    <string name="arrange_photos_added">%1$d фото қосылды</string>
+    <string name="arrange_delete_photo">%1$s жою</string>
+    <string name="arrange_videos_section">Экран қорғауышқа арналған бейнелерім</string>
+    <string name="arrange_add_video">Бейне қосу</string>
+    <string name="arrange_video_saved">Бейне сақталды</string>
+    <string name="arrange_video_failed">Бұл бейнені қосу мүмкін болмады</string>
+    <string name="arrange_delete_video">%1$s жою</string>
+    <string name="arrange_media_hint">Фото мен бейне осы планшеттің өз файлдарынан алынады. Бейне тек MP4 және MOV болады.</string>
+
+    <string name="arrange_weather_section">Ауа райы қаласы</string>
+    <string name="arrange_weather_city_now">Ауа райы көрсетілетін қала: %1$s</string>
+    <string name="arrange_weather_use">Осы қаланы пайдалану</string>
+    <string name="arrange_weather_auto">Қаланы автоматты анықтау</string>
+    <string name="arrange_weather_hint">Қала атауын енгізіп, «Осы қаланы пайдалану» батырмасын басыңыз. Автоматты анықтау желінің сыртқы мекенжайына сүйенеді және қателесуі мүмкін.</string>
+    <string name="arrange_city_not_found">Мұндай қала табылмады</string>
+    <string name="arrange_copy_report">Диагностиканы көшіру</string>
+    <string name="arrange_delete_confirm">%1$s жою үшін тағы басыңыз</string>
+    <string name="arrange_city_empty">Алдымен қала атауын енгізіңіз</string>
+</resources>

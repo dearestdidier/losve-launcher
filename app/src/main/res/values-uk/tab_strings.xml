@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- losve-tab: сенсорний інтерфейс для планшета -->
+    <string name="menu_rename_app">Перейменувати</string>
+    <string name="menu_save_name">Зберегти назву</string>
+    <string name="tab_performance">Продуктивність</string>
+    <string name="tab_video_cap">Відео: 1080p / 30 кадр/с / SDR</string>
+    <string name="tab_auto_bitrate">Авт. зниження бітрейту</string>
+    <string name="tab_glass">Матове скло</string>
+    <string name="tab_glass_high">Високе (два шари)</string>
+    <string name="tab_glass_low">Низьке (один шар)</string>
+    <string name="tab_glass_off">Вимк. (суцільний колір)</string>
+    <string name="tab_low_animation">Менше анімації</string>
+</resources>
